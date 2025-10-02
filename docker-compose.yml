@@ -1,0 +1,27 @@
+services:
+  run-tests: &run-tests-base
+    build:
+      context: .
+      dockerfile: tests/docker/Dockerfile
+    container_name: run_tests
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+      - ./libs:/opt/spark/work-dir/module/libs
+      - ./notebooks:/opt/spark/work-dir/module/notebooks
+      - ./tests:/opt/spark/work-dir/module/tests
+    command: ["pytest", "module/"]
+
+  run-tests-local:
+    <<: *run-tests-base
+    container_name: run_tests_local
+    environment:
+      - TESTCONTAINERS_HOST_OVERRIDE=host.docker.internal
+
+  playground:
+    <<: *run-tests-base
+    container_name: playground
+    environment:
+      - TESTCONTAINERS_HOST_OVERRIDE=host.docker.internal
+    command: ["bash"]
+    stdin_open: true
+    tty: true

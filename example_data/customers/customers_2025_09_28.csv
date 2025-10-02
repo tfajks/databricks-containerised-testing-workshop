@@ -1,0 +1,5 @@
+customer_id,first_name,last_name,email,signup_date,country,valid_from
+7f3a1a3e-5b4a-4f2e-9b6c-8b2d1a7f5c9d,Alice,Smith,alice.smith@example.com,2025-09-20,US,2025-09-28
+d4e6a5c1-3f2b-41b2-9c7e-8f4a2b9e3d7a,Bob,Jones,bob.jones@example.com,2025-09-21,UK,2025-09-28
+f6a3e2b1-9c4d-4b8f-a7e1-2c3b4d5f6a7e,Clara,Weiss,clara.weiss@example.com,2025-09-22,DE,2025-09-28
+e1b2c3d4-5f6a-47b8-9c0d-1e2f3a4b5c6d,,Nguyen,minh.nguyen@example.com,2025-09-28,VN,2025-09-28
