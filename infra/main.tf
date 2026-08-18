@@ -15,12 +15,12 @@ terraform {
 
 # Databricks "account" provider - manages organization-level resources like metastores
 # and storage credentials. Uses the global Databricks account API endpoint.
-# "azure-cli" auth means it uses your logged-in Azure CLI credentials.
+# PAT auth provides account-level access needed for Unity Catalog operations.
 provider "databricks" {
   alias      = "account"
   host       = "https://accounts.azuredatabricks.net"
   account_id = var.databricks_account_id
-  auth_type  = "azure-cli"
+  token      = var.databricks_account_pat
 }
 
 
