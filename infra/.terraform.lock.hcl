@@ -5,6 +5,7 @@ provider "registry.terraform.io/databricks/databricks" {
   version = "1.90.0"
   hashes = [
     "h1:Jji36cAsOBBxGzJmtbBuaR5iOfZl7e4jzDOvsyYku2s=",
+    "h1:VJIIzh7qboerB8OBqf7h4jzYG0l4PAx6k86XaNSy2Cs=",
     "zh:3dc2e3d78fd8b78d9bde478a84550c426e678132810072f8225687f76750fca5",
     "zh:8137f15ba0610b0f2e82b3c427a1651f0f327af8566f80b18c8b94edf9b322e4",
     "zh:962e50e865ce4d8e22e97e92b47095c0e082bc739a9611c4dd5a49b705856f35",
@@ -19,6 +20,7 @@ provider "registry.terraform.io/hashicorp/azurerm" {
   constraints = "4.45.1"
   hashes = [
     "h1:EqW8SSqI1k/TbmvJJoQtFGu/bmq6udit9lMuGXjSWhc=",
+    "h1:gzxUmsNMGsICKFTrJoEcXxAhJZmqAF2+sXpYmPUGXLc=",
     "zh:316ee6968dce966b07e706d0e691f11a8464ff1e5bc00f1d68c5d39e7ec3c9d6",
     "zh:3ca79de740976f9700afb223781d6e685ca54858cc0df8b81d50cf0b08c2873f",
     "zh:6514c0091045521d4f52f34c833b490bffc38ae73a1778110ae0e6483dd60f15",

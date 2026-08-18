@@ -14,6 +14,11 @@ variable "databricks_account_id" {
   description = "The databricks account id from https://accounts.azuredatabricks.net"
 }
 
+variable "databricks_account_pat" {
+  description = "Databricks personal access token for account-level authentication"
+  sensitive   = true
+}
+
 variable "azure_subscription_id" {
   description = "The subscription id under which to create the resources in"
 }
